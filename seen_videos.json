@@ -25,8 +25,8 @@
       "last_video_id": "J2Suw6y3V54"
     },
     "UCrGLm-Drgv0vbbemwwHeXJw": {
-      "last_published": "2026-11-27T17:50:56+00:00",
-      "last_video_id": "ehv5PkZLOaA"
+      "last_published": "2026-11-29T16:00:19+00:00",
+      "last_video_id": "VMYAAk3YXxQ"
     },
     "UCvLnTGJQthqju38QPtaD64Q": {
       "last_published": "2026-11-27T15:52:47+00:00",
@@ -37,5 +37,10 @@
       "last_video_id": "mwyQCRhesqU"
     }
   },
-  "pending": {}
+  "pending": {
+    "Xj8FnpsL4FY": {
+      "attempts": 0,
+      "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
+    }
+  }
 }
