@@ -33,8 +33,8 @@
       "last_video_id": "vNjTTtVk20o"
     },
     "UCwKB_00dPL3x5XmHF9IJCrg": {
-      "last_published": "2026-12-01T12:45:20+00:00",
-      "last_video_id": "U5pCrxwlqnU"
+      "last_published": "2026-12-02T18:35:19+00:00",
+      "last_video_id": "NhbV7Md0_Gw"
     }
   },
   "pending": {
@@ -42,9 +42,13 @@
       "attempts": 0,
       "channel_id": "UCrGLm-Drgv0vbbemwwHeXJw"
     },
-    "Eu3g5TpiWns": {
+    "APPkeQuAiM4": {
       "attempts": 0,
-      "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
+      "channel_id": "UCngIhBkikUe6e7tZTjpKK7Q"
+    },
+    "PBmrazbSXe0": {
+      "attempts": 0,
+      "channel_id": "UCTPm4y283GIygUCq4a_T96Q"
     },
     "SKfYkM8attM": {
       "attempts": 0,
@@ -62,6 +66,10 @@
       "attempts": 0,
       "channel_id": "UCTPm4y283GIygUCq4a_T96Q"
     },
+    "cRAhLgo60Xw": {
+      "attempts": 0,
+      "channel_id": "UCrGLm-Drgv0vbbemwwHeXJw"
+    },
     "cuAQC37hNhY": {
       "attempts": 0,
       "channel_id": "UC_niVs5ITmD-qgnxph8CohA"
@@ -74,21 +82,41 @@
       "attempts": 0,
       "channel_id": "UCrGLm-Drgv0vbbemwwHeXJw"
     },
+    "kC5VzMMPY6E": {
+      "attempts": 0,
+      "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
+    },
+    "lXBU_Oy7nRU": {
+      "attempts": 0,
+      "channel_id": "UCTPm4y283GIygUCq4a_T96Q"
+    },
     "nMWzSvEBfE0": {
       "attempts": 0,
       "channel_id": "UC3AdN1bEmEonuSwXNS8LixQ"
     },
-    "nwmreCPSseQ": {
+    "plBr4R3OcNU": {
       "attempts": 0,
       "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
     },
-    "t2dDco9Qm-M": {
+    "uD7nw7jUnRc": {
       "attempts": 0,
-      "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
+      "channel_id": "UCp6aBHRM6ZS_kLeC57HV4kg"
     },
     "vnsVi_3y6yk": {
       "attempts": 0,
       "channel_id": "UCp6aBHRM6ZS_kLeC57HV4kg"
+    },
+    "w15TSSmXS68": {
+      "attempts": 0,
+      "channel_id": "UC_niVs5ITmD-qgnxph8CohA"
+    },
+    "ws66j-k530k": {
+      "attempts": 0,
+      "channel_id": "UCrGLm-Drgv0vbbemwwHeXJw"
+    },
+    "z0qAkbyqvas": {
+      "attempts": 0,
+      "channel_id": "UC3AdN1bEmEonuSwXNS8LixQ"
     }
   }
 }
