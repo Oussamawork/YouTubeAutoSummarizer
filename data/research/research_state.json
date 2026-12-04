@@ -20864,6 +20864,14 @@
       "active_run_key": null,
       "adopted_from": "stored_transcript",
       "attempt_count": 0,
+      "budget_check": {
+        "allowed": false,
+        "estimated": 1,
+        "reason": "summary_reserve_protected",
+        "remaining": 0,
+        "reserve": 4,
+        "workload": 0
+      },
       "channel_id": "UCngIhBkikUe6e7tZTjpKK7Q",
       "channel_name": "More Crypto Online",
       "coverage_status": null,
@@ -20872,7 +20880,7 @@
       "extraction_model": null,
       "extraction_prompt_version": "2",
       "failed_chunk_ids": [],
-      "failure_reason": "llm_quota",
+      "failure_reason": "summary_reserve_protected",
       "last_attempt_at": null,
       "next_eligible_at": null,
       "normalization_version": "1",
@@ -20894,7 +20902,7 @@
       "transcript_language": "en",
       "transcript_source": "supadata",
       "transcript_stored": true,
-      "updated_at": "2026-12-04T15:50:53+00:00",
+      "updated_at": "2026-12-04T20:40:44+00:00",
       "video_id": "VPEcOPz-JHs",
       "video_title": "Has Bitcoin Already Bottomed?"
     },
