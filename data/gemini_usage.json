@@ -2,8 +2,10 @@
   "day": "2026-12-06",
   "failed": {
     "gemini-3.6-flash": 6,
-    "gemini-3.7-flash": 6
+    "gemini-3.7-flash": 9
   },
-  "models": {},
+  "models": {
+    "gemini-3.6-flash": 9
+  },
   "spent": {}
 }
