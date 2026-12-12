@@ -1,8 +1,11 @@
 {
-  "day": "2026-12-11",
-  "failed": {},
+  "day": "2026-12-12",
+  "failed": {
+    "gemini-3.7-flash": 3
+  },
   "models": {
-    "gemini-3.7-flash": 7
+    "gemini-3.6-flash": 2,
+    "gemini-3.7-flash": 1
   },
   "spent": {}
 }
