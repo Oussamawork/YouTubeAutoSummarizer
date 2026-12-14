@@ -2,5 +2,11 @@
   "cycle": "2026-12-01",
   "count": 174,
   "day": "2026-12-14",
-  "day_count": 4
+  "day_count": 4,
+  "provider_spent": {
+    "cycle": "2026-12-01",
+    "keys": 3,
+    "first_day": "2026-12-14",
+    "checked_day": "2026-12-14"
+  }
 }

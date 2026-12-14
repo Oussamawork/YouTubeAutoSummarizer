@@ -1,7 +1,7 @@
 {
   "models": {
     "gemini-3.6-flash": {
-      "capability_checked_at": "2026-12-07T03:14:46+00:00",
+      "capability_checked_at": "2026-12-14T17:22:16+00:00",
       "context_window_limit": null,
       "input_token_limit": 1048576,
       "output_token_limit": 65536,

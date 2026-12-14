@@ -33,9 +33,26 @@
       "last_video_id": "38xyL_jiTpk"
     },
     "UCwKB_00dPL3x5XmHF9IJCrg": {
-      "last_published": "2026-12-13T20:13:32+00:00",
-      "last_video_id": "gOHLsSSPjBA"
+      "last_published": "2026-12-14T15:45:05+00:00",
+      "last_video_id": "0a6rSanbcRY"
     }
   },
-  "pending": {}
+  "pending": {
+    "Eh15hV63W6s": {
+      "attempts": 0,
+      "channel_id": "UCrGLm-Drgv0vbbemwwHeXJw"
+    },
+    "IWCyaMIh49k": {
+      "attempts": 0,
+      "channel_id": "UCwKB_00dPL3x5XmHF9IJCrg"
+    },
+    "LY7kGwSCI84": {
+      "attempts": 0,
+      "channel_id": "UCngIhBkikUe6e7tZTjpKK7Q"
+    },
+    "VV0LtWMH49s": {
+      "attempts": 0,
+      "channel_id": "UC3AdN1bEmEonuSwXNS8LixQ"
+    }
+  }
 }
