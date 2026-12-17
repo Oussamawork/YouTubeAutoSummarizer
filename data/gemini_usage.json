@@ -5,16 +5,16 @@
     "gemini-3.7-flash": 6
   },
   "models": {
-    "gemini-3-flash-preview": 2,
-    "gemini-3.5-flash": 6,
+    "gemini-3-flash-preview": 5,
+    "gemini-3.5-flash": 9,
     "gemini-3.6-flash": 6,
-    "gemini-3.7-flash": 8
+    "gemini-3.7-flash": 14
   },
   "spent": {
-    "gemini-3.7-flash": {
-      "at": "2026-12-17T18:12:02+00:00",
+    "gemini-3.5-flash": {
+      "at": "2026-12-17T22:04:23+00:00",
       "confirmations": 1,
-      "used": 8
+      "used": 9
     }
   }
 }
