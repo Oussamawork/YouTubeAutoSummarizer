@@ -37,5 +37,14 @@
       "last_video_id": "2rPpGHxifhY"
     }
   },
-  "pending": {}
+  "pending": {
+    "IDVRaJ0eMK4": {
+      "attempts": 0,
+      "channel_id": "UCngIhBkikUe6e7tZTjpKK7Q"
+    },
+    "l2Cx2zIw0wI": {
+      "attempts": 0,
+      "channel_id": "UCTPm4y283GIygUCq4a_T96Q"
+    }
+  }
 }
