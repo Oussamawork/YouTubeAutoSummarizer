@@ -1,12 +1,12 @@
 {
   "channels": {
     "UC3AdN1bEmEonuSwXNS8LixQ": {
-      "last_published": "2026-12-17T18:00:21+00:00",
-      "last_video_id": "z4WeGDT4-5I"
+      "last_published": "2026-12-18T17:00:02+00:00",
+      "last_video_id": "aKkDBxHTiPs"
     },
     "UCTPm4y283GIygUCq4a_T96Q": {
-      "last_published": "2026-12-17T04:14:39+00:00",
-      "last_video_id": "I3flN1Qbrg0"
+      "last_published": "2026-12-18T05:29:04+00:00",
+      "last_video_id": "l2Cx2zIw0wI"
     },
     "UC_niVs5ITmD-qgnxph8CohA": {
       "last_published": "2026-12-17T18:00:39+00:00",
@@ -17,8 +17,8 @@
       "last_video_id": "pQyMFO41RBs"
     },
     "UCngIhBkikUe6e7tZTjpKK7Q": {
-      "last_published": "2026-12-17T16:36:22+00:00",
-      "last_video_id": "Kt8C69YJvbQ"
+      "last_published": "2026-12-18T04:29:01+00:00",
+      "last_video_id": "IDVRaJ0eMK4"
     },
     "UCp6aBHRM6ZS_kLeC57HV4kg": {
       "last_published": "2026-12-17T18:00:13+00:00",
@@ -29,22 +29,13 @@
       "last_video_id": "Q54a20a97qI"
     },
     "UCvLnTGJQthqju38QPtaD64Q": {
-      "last_published": "2026-12-11T12:54:44+00:00",
-      "last_video_id": "38xyL_jiTpk"
+      "last_published": "2026-12-18T16:00:20+00:00",
+      "last_video_id": "QeEYzD2Rk1w"
     },
     "UCwKB_00dPL3x5XmHF9IJCrg": {
-      "last_published": "2026-12-17T19:44:41+00:00",
-      "last_video_id": "2rPpGHxifhY"
+      "last_published": "2026-12-18T12:45:16+00:00",
+      "last_video_id": "VFbvdzo5IGQ"
     }
   },
-  "pending": {
-    "IDVRaJ0eMK4": {
-      "attempts": 0,
-      "channel_id": "UCngIhBkikUe6e7tZTjpKK7Q"
-    },
-    "l2Cx2zIw0wI": {
-      "attempts": 0,
-      "channel_id": "UCTPm4y283GIygUCq4a_T96Q"
-    }
-  }
+  "pending": {}
 }
