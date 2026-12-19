@@ -7,7 +7,7 @@
   "models": {
     "gemini-3.5-flash": 1,
     "gemini-3.6-flash": 2,
-    "gemini-3.7-flash": 10
+    "gemini-3.7-flash": 11
   },
   "spent": {}
 }
